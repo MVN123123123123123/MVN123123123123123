@@ -19,12 +19,7 @@
 
 - point of view on the lgbt community: no. get out. all of them are pervert, exclude the ones that is biogenetically in that group of people.
 
-## that's it. for the ones that wants to contact me ( like absolutely noone)
-- X: no. never.
-- discord: phobochienxu
-- youtube: no.
-- facebook: no.
-
+## that's it. 
 
 <!--
 **MVN123123123123123/MVN123123123123123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
